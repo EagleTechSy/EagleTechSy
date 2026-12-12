@@ -87,7 +87,7 @@ I create modern, user-friendly mobile applications, taking each idea from the fi
   <img src="https://skillicons.dev/icons?i=gmail&theme=dark" width="52" height="52" alt="Email" />
 </a>
 &nbsp;
-<a href="https://github.com/Eagle96Sy" aria-label="GitHub">
+<a href="https://github.com/EagleTechSy" aria-label="GitHub">
   <img src="https://skillicons.dev/icons?i=github&theme=dark" width="52" height="52" alt="GitHub" />
 </a>
 
