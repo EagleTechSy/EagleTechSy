@@ -35,7 +35,7 @@ I create modern, user-friendly mobile applications, taking each idea from the fi
 
 ## 💜 Featured Work
 
-- **Dribbble Web Design** — UI Design · Landing Page
+- **Dribbble Redesign** — UI Design · Landing Page
 - **IChat App** — UI Design · Mobile App
 - **Coffee Beans App** — UI Design · Mobile App
 - **YouTube Redesign** — UI Design · Video Platform
