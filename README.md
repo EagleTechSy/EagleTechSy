@@ -35,6 +35,8 @@ I create modern, user-friendly mobile applications, taking each idea from the fi
 
 ## 💜 Featured Work
 
+🌐 **Portfolio:** [EagleTechSy.github.io](https://eagletechsy.github.io/)
+
 - **Dribbble Redesign** — UI Design · Landing Page
 - **IChat App** — UI Design · Mobile App
 - **Coffee Beans App** — UI Design · Mobile App
