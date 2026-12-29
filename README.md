@@ -39,7 +39,7 @@ I create modern, user-friendly mobile applications, taking each idea from the fi
 
 ## 💜 Featured Work
 
-🌐 **Portfolio:** [eagletechsy.com](https://eagletechsy.com/)
+🌐 **Portfolio:** [eagletechsy.com/portfolio](https://eagletechsy.com/portfolio/)
 
 - [**YAY Quick Chat**](https://yay-quick-chat.eagle6ray6.workers.dev/) — Live web app
 - **ChatApp** — Mobile messenger · Coming soon
