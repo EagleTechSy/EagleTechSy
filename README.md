@@ -16,6 +16,10 @@
 <img src="https://img.shields.io/badge/Git-17161D?style=for-the-badge&logo=git&logoColor=F05032" alt="Git" />
 <img src="https://img.shields.io/badge/GitHub-17161D?style=for-the-badge&logo=github&logoColor=E9D5FF" alt="GitHub" />
 
+<br />
+
+[**🌐 Visit my website ↗**](https://eagletechsy.com/)
+
 </div>
 
 ---
@@ -35,7 +39,7 @@ I create modern, user-friendly mobile applications, taking each idea from the fi
 
 ## 💜 Featured Work
 
-🌐 **Portfolio:** [EagleTechSy.github.io](https://eagletechsy.github.io/)
+🌐 **Portfolio:** [eagletechsy.com](https://eagletechsy.com/)
 
 - [**YAY Quick Chat**](https://yay-quick-chat.eagle6ray6.workers.dev/) — Live web app
 - **ChatApp** — Mobile messenger · Coming soon
