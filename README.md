@@ -37,8 +37,10 @@ I create modern, user-friendly mobile applications, taking each idea from the fi
 
 🌐 **Portfolio:** [EagleTechSy.github.io](https://eagletechsy.github.io/)
 
+- [**YAY Quick Chat**](https://yay-quick-chat.eagle6ray6.workers.dev/) — Live web app
+- **ChatApp** — Mobile messenger · Coming soon
+- **N** — Coming soon
 - **Dribbble Redesign** — UI Design · Landing Page
-- **IChat App** — UI Design · Mobile App
 - **Coffee Beans App** — UI Design · Mobile App
 - **YouTube Redesign** — UI Design · Video Platform
 
