@@ -41,7 +41,7 @@ I create modern, user-friendly mobile applications, taking each idea from the fi
 
 🌐 **Portfolio:** [eagletechsy.com/portfolio](https://eagletechsy.com/portfolio/)
 
-- [**YAY Quick Chat**](https://yay-quick-chat.eagle6ray6.workers.dev/) — Live web app
+- [**YAY Quick Chat**](https://yay.eagletechsy.com/) — Live web app
 - **ChatApp** — Mobile messenger · Coming soon
 - **N** — Coming soon
 - **Dribbble Redesign** — UI Design · Landing Page
@@ -80,15 +80,15 @@ I create modern, user-friendly mobile applications, taking each idea from the fi
 
 <div align="center">
 
-<a href="https://yay-quick-chat.eagle6ray6.workers.dev">
-  <img src="https://yay-quick-chat.eagle6ray6.workers.dev/icon.svg" width="84" height="84" alt="YAY Quick Chat icon" />
+<a href="https://yay.eagletechsy.com">
+  <img src="https://yay.eagletechsy.com/icon.svg" width="84" height="84" alt="YAY Quick Chat icon" />
 </a>
 
-### [YAY Quick Chat](https://yay-quick-chat.eagle6ray6.workers.dev)
+### [YAY Quick Chat](https://yay.eagletechsy.com)
 
 Simple chat with no account and no hassle. Meet strangers and discover new cultures in 1-to-1 chats or fun chat rooms — or create your own private room, invite your friends with a link, and stay in full control.
 
-**Developed by Ali Habeb** · [Try it live](https://yay-quick-chat.eagle6ray6.workers.dev)
+**Developed by Ali Habeb** · [Try it live](https://yay.eagletechsy.com)
 
 </div>
 
